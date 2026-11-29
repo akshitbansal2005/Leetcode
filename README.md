@@ -481,4 +481,8 @@
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/akshitbansal2005/Leetcode/tree/master/0785-is-graph-bipartite) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/akshitbansal2005/Leetcode/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
