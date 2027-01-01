@@ -297,6 +297,7 @@
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/akshitbansal2005/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0222-count-complete-tree-nodes](https://github.com/akshitbansal2005/Leetcode/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/akshitbansal2005/Leetcode/tree/master/0278-first-bad-version) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/akshitbansal2005/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/akshitbansal2005/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 ## Bit Manipulation
@@ -519,4 +520,8 @@
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/akshitbansal2005/Leetcode/tree/master/0802-find-eventual-safe-states) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/akshitbansal2005/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
